@@ -19,15 +19,15 @@
     "repository": "https://github.com/NBBotz/Auto_Filter_Bot",
     "env": {
         "BOT_TOKEN": {
-            "description": "Your bot token.",
+            "description": "8513883438:AAFpXRpYkU-qXA8C3tify3AH-WDIVtuWCm8",
             "required": true
         },
         "API_ID": {
-            "description": "Get this value from https://my.telegram.org",
+            "description": "28408609",
             "required": true
         },
         "API_HASH": {
-            "description": "Get this value from https://my.telegram.org",
+            "description": "d6ddeafb0c189d91b8197ad49103e806",
             "required": true
         },
         "CHANNELS": {
@@ -35,7 +35,7 @@
             "required": false
         },
         "ADMINS": {
-            "description": "Username or ID of Admin. Separate multiple Admins by space.",
+            "description": "5665480584",
             "required": true
         },
         "PICS": {
@@ -43,7 +43,7 @@
             "required": false
         },
         "LOG_CHANNEL": {
-            "description": "Bot Logs,Give a channel id with -100xxxxxxx",
+            "description": "-1002599753693",
             "required": true
         },
         "AUTH_USERS": {
@@ -55,7 +55,7 @@
             "required": false
         },
         "DATABASE_URI": {
-            "description": "mongoDB URI. Get this value from https://www.mongodb.com.",
+            "description": "mongodb+srv://teddugovardhan544_db_user:WVjIA96jQ31net0j@cluster0.kwkkleo.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
             "required": true
         },
         "DATABASE_URI2": {
@@ -63,7 +63,7 @@
             "required": true
         },
         "DATABASE_NAME": {
-            "description": "Name of the database in mongoDB.",
+            "description": "mongodb+srv://teddugovardhan544_db_user:WVjIA96jQ31net0j@cluster0.kwkkleo.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
             "required": false
         },
         "COLLECTION_NAME": {
